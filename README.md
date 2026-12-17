@@ -37,13 +37,25 @@
 
 ## 📸 Скриншоти
 
-| Каталог (ПК та мобільна версія) | Сторінка товару (карусель і лупа) |
+### Каталог товарів
+| ПК-версія | Мобільна версія |
 | :---: | :---: |
-| ![Каталог](docs/screenshots/catalog.png) | ![Сторінка товару](docs/screenshots/product-detail.png) |
+| <img src="docs/screenshots/catalogPC.png" alt="Каталог — ПК-версія" width="600"> | <img src="docs/screenshots/CatalogMobile.png" alt="Каталог — мобільна версія" width="200"> |
 
-| Кошик користувача | Оформлення замовлення |
+### Сторінка товару (карусель і лупа)
+| ПК-версія | Мобільна версія |
 | :---: | :---: |
-| ![Кошик](docs/screenshots/basket.png) | ![Оформлення замовлення](docs/screenshots/order-create.png) |
+| <img src="docs/screenshots/product-detailPC.png" alt="Сторінка товару — ПК-версія" width="600"> | <img src="docs/screenshots/product-detailMobile.png" alt="Сторінка товару — мобільна версія" width="200"> |
+
+### Кошик користувача
+| ПК-версія | Мобільна версія |
+| :---: | :---: |
+| <img src="docs/screenshots/basketPC.png" alt="Кошик — ПК-версія" width="600"> | <img src="docs/screenshots/basketMobile.png" alt="Кошик — мобільна версія" width="200"> |
+
+### Оформлення замовлення
+| ПК-версія | Мобільна версія |
+| :---: | :---: |
+| <img src="docs/screenshots/order-createPC.png" alt="Оформлення замовлення — ПК-версія" width="600"> | <img src="docs/screenshots/order-createMobile.png" alt="Оформлення замовлення — мобільна версія" width="200"> |
 
 ---
 

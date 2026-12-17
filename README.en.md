@@ -37,13 +37,25 @@
 
 ## 📸 Screenshots
 
-| Catalog (Desktop & Mobile) | Product Detail (Carousel & Zoom) |
+### Product Catalog
+| Desktop Version | Mobile Version |
 | :---: | :---: |
-| ![Catalog](docs/screenshots/catalog.png) | ![Product Detail](docs/screenshots/product-detail.png) |
+| <img src="docs/screenshots/catalogPC.png" alt="Catalog — Desktop Version" width="600"> | <img src="docs/screenshots/CatalogMobile.png" alt="Catalog — Mobile Version" width="200"> |
 
-| Shopping Basket | Order Checkout |
+### Product Detail (Carousel & Zoom)
+| Desktop Version | Mobile Version |
 | :---: | :---: |
-| ![Basket](docs/screenshots/basket.png) | ![Order Checkout](docs/screenshots/order-create.png) |
+| <img src="docs/screenshots/product-detailPC.png" alt="Product Detail — Desktop Version" width="600"> | <img src="docs/screenshots/product-detailMobile.png" alt="Product Detail — Mobile Version" width="200"> |
+
+### Shopping Basket
+| Desktop Version | Mobile Version |
+| :---: | :---: |
+| <img src="docs/screenshots/basketPC.png" alt="Shopping Basket — Desktop Version" width="600"> | <img src="docs/screenshots/basketMobile.png" alt="Shopping Basket — Mobile Version" width="200"> |
+
+### Order Checkout
+| Desktop Version | Mobile Version |
+| :---: | :---: |
+| <img src="docs/screenshots/order-createPC.png" alt="Order Checkout — Desktop Version" width="600"> | <img src="docs/screenshots/order-createMobile.png" alt="Order Checkout — Mobile Version" width="200"> |
 
 ---
 
