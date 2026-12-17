@@ -114,8 +114,8 @@ VoidStreetShop-Python-Django-/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/argx4/VoidStreetShop-Python-Django-.git
-cd VoidStreetShop-Python-Django-
+git clone https://github.com/argx4/VoidStreetShop-Django.git
+cd VoidStreetShop-Django
 ```
 
 ### 2. Create and activate a virtual environment
