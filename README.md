@@ -114,8 +114,8 @@ VoidStreetShop-Python-Django-/
 
 ### 1. Клонування репозиторію
 ```bash
-git clone https://github.com/argx4/VoidStreetShop-Python-Django-.git
-cd VoidStreetShop-Python-Django-
+git clone https://github.com/argx4/VoidStreetShop-Django.git
+cd VoidStreetShop-Django
 ```
 
 ### 2. Створення та активація віртуального середовища
